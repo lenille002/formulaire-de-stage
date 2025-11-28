@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+        }
+
+        .contact-container {
+            display: flex;
+            width: 800px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 22px;
+            overflow: hidden;
+        }
+
+        .info-section {
+            background-color: #e9ecef;
+            padding: 40px;
+            width: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-content h2 {
+            font-size: 1em;
+            color: #0d285a;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .info-content p {
+            font-size: 1em;
+            color: #0d285a ;
+            line-height: 1.5;
+            font-weight: 500;
+        }
+
+        .social-media {
+            margin-top: 30px;
+        }
+
+        .social-media h2 {
+            font-size: 1em;
+            color: #0d285a;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .social-icons a {
+            background-color: #0d285a; /* FOND BLEU FONCÉ */
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .social-icons svg {
+            width: 20px;
+            height: 20px;
+            fill: #ffffff; /* ICÔNES BLANCHES */
+        }
+
+        .social-icons a:hover {
+            background-color: #050505; /* Bleu plus clair au survol */
+            transform: scale(1.05);
+        }
+
+        .copyright {
+            margin-top: auto;
+            font-size: 0.9em;
+            color: #0d285a;
+            font-weight: 500;
+        }
+
+        .form-section {
+            background-color: #0d285a;
+            padding: 40px;
+            width: 50%;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .form-section h2 {
+            font-size: 1.4em;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1em;
+            box-sizing: border-box;
+            background-color: rgba(255, 255, 255, 0.8);
+            color: #333;
+        }
+
+        .form-group textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #777;
+        }
+
+        button {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 12px 30px;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            cursor: pointer;
+            width: auto;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background-color: white;
+            color: #0d285a;
+        }
+    </style>
+</head>
+<body>
+
+<div class="contact-container">
+    <div class="info-section">
+        <div class="info-content">
+            <h2>Lieu</h2>
+            <p>28 Jackson Blvd Ste 1020 Chicago <br>IL 60604-2340</p>
+            <div class="social-media">
+                <h2>Suivez nous</h2>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank" >
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2c-5.522 0-10 4.478-10 10s4.478 10 10 10 10-4.478 10-10-4.478-10-10-10zm2 10.5h-2v5h-2v-5h-2v-2h4v-2c0-2.209 1.488-3.662 4.197-3.662h2.803v2.5h-2.155c-1.015 0-1.845.83-1.845 1.845v1.317h4.084l-.571 2.5h-3.513v5h-2v-5z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.twitter.com/" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2c-5.522 0-10 4.478-10 10s4.478 10 10 10 10-4.478 10-10-4.478-10-10-10zm-2.455 16.035c-2.43 0-3.957-1.124-4.832-2.316.488.084.975.126 1.463.126 2.062 0 3.82-1.353 4.46-3.18.212-1.827-.615-3.585-1.996-4.78.618.064 1.258.096 1.905.096 4.39 0 7.954-3.564 7.954-7.954 0-.128-.01-.256-.02-.384.536-.45 1.056-.967 1.54-1.486-.532.232-1.12.385-1.745.454.614-.378 1.082-.962 1.303-1.638-.574.34-1.21.587-1.898.723-1.39-1.48-3.765-1.92-5.718-1.077-2.31 1.05-3.076 3.613-2.026 5.923.49.85.992 1.637 1.608 2.378-2.19-.092-4.218-1.144-5.603-2.735-.74.622-1.17 1.432-1.17 2.302 0 1.597.946 2.91 2.35 3.513-.74-.01-1.442-.206-2.067-.568v.025c0 2.553 1.85 4.67 4.298 5.163-.45.12-1.002.18-1.554.18-.382 0-.745-.04-1.11-.115.688 2.155 2.668 3.72 4.98 3.763-1.765 1.38-3.992 2.09-6.31 2.09-1.025 0-1.998-.06-2.946-.172.934.33 2.002.503 3.123.503z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2c-5.522 0-10 4.478-10 10s4.478 10 10 10 10-4.478 10-10-4.478-10-10-10zm5.137 13.916c-.198.118-.41.228-.62.336-.184.098-.372.19-.556.277-1.306.636-2.617.95-3.93.95-1.155 0-2.227-.266-3.238-.792-.612-.317-1.157-.74-1.644-1.267-.208-.225-.407-.46-.596-.71-.24-.316-.46-.66-.668-1.03-.186-.33-.35-.68-.492-1.038-.13-.32-.238-.64-.326-.957-.066-.23-.118-.456-.153-.678-.024-.15-.034-.287-.034-.411 0-.158.016-.328.046-.51-.01.12-.016.24-.016.36 0 1.29.35 2.33.91 3.12.56.79 1.34 1.39 2.35 1.8.84.34 1.76.51 2.76.51 1.63 0 3.01-.58 4.14-1.74 1.13-1.16 1.7-2.67 1.7-4.52 0-1.73-.55-3.13-1.64-4.22-.53-.53-1.17-1-1.92-1.4-.76-.4-1.57-.61-2.42-.61-1.27 0-2.4.45-3.39 1.35-.98.89-1.47 2.09-1.47 3.59 0 .28.02.54.06.77.04.22.08.45.13.68.04.18.09.38.16.57.06.2.14.4.22.6.09.21.19.41.31.62.11.2.24.4.39.6.14.2.3.39.46.58.17.18.35.34.54.49.2.15.4.29.62.43.21.13.43.25.66.36.23.1.47.19.72.27.24.08.5.15.76.20.26.05.53.07.80.07.72 0 1.36-.14 1.93-.41.57-.27 1.05-.66 1.45-1.16.33-.42.54-.80.64-1.15.11-.34.16-.72.16-1.12 0-.30-.02-.60-.07-.88-.06-.30-.15-.59-.26-.85-.14-.30-.30-.58-.49-.83-.17-.23-.37-.45-.58-.65-.18-.18-.38-.35-.59-.50-.22-.16-.45-.30-.70-.44-.24-.13-.50-.25-.76-.36-.26-.11-.53-.20-.80-.28-.27-.08-.54-.12-.80-.12-.55 0-1.02.09-1.40.27-.39.18-.70.42-.92.74-.21.32-.30.72-.26 1.19.04.47.23.97.58 1.50.34.53.75 1.02 1.23 1.48.47.45.96.84 1.48 1.18.52.34 1.04.59 1.58.76.54.16 1.08.24 1.62.24.32 0 .60-.03.85-.10.25-.07.47-.16.68-.28.21-.12.39-.27.53-.46.15-.19.25-.42.32-.68.07-.27.10-.57.10-.90 0-1.10-.38-1.92-1.15-2.44-.77-.52-1.85-.78-3.23-.78-.58 0-1.14.07-1.68.20-.55.13-1.07.31-1.57.54-.49.23-.97.50-1.43.83-.46.32-.89.69-1.31 1.08-.41.40-.78.85-1.11 1.32-.32.48-.56 1-.72 1.57-.16.57-.24 1.16-.24 1.77 0 1.63.48 2.92 1.44 3.86.96.95 2.15 1.42 3.56 1.42.92 0 1.76-.19 2.53-.57.77-.38 1.38-.93 1.83-1.65.17-.27.30-.57.38-.89.07-.33.09-.67.09-1.02 0-.41-.03-.80-.09-1.15-.06-.35-.14-.68-.25-.99l.004-.006.002-.003.001-.002z"/>
+                        </svg>
+                    </a>
+                    <a href="https://www.google.com/" target="_blank">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <path d="M12 2c-5.522 0-10 4.478-10 10s4.478 10 10 10 10-4.478 10-10-4.478-10-10-10zm-4 10c0 2.209-1.791 4-4 4s-4-1.791-4-4c0-2.209 1.791-4 4-4s4 1.791 4 4z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">© 2021 Politique de confidentialité</p>
+    </div>
+
+    <div class="form-section">
+        <h2>Formulaire de contact</h2>
+        <form>
+            <div class="form-group">
+                <input type="text" placeholder="Enter your Name">
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Enter a valid email address">
+            </div>
+            <div class="form-group">
+                <textarea placeholder="Enter your message"></textarea>
+            </div>
+            <button type="submit">Nous faire parvenir</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
