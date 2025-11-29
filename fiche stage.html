@@ -529,7 +529,7 @@
 
             height: 4px;
 
-            background: rgba(255, 123, 0, 0.6);
+            background: rgba(120, 119, 117, 0.6);
 
             border-radius: 50%;
 
@@ -561,11 +561,15 @@
 
 
 
-        .card h4 {
+        .card h5 {
+animation: typewriter 2s steps(40, end); white-space: nowrap;
+            animation: slideInFromTop 1s ease-out;
+              transition: left 0.5s;
 
-            animation: slideInFromTop 1.5s ease-out;
-
-            text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            transition: all 0.3s ease;
+           transform: translateY(-3px) scale(1.05);
+            animation: pulseGlow 2s infinite;
+            text-shadow: 0 5px 15px rgba(244, 244, 244, 0.5);
 
         }
 
@@ -619,7 +623,7 @@
 
             height: 100%;
 
-            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            background: linear-gradient(90deg, transparent, rgba(206, 15, 15, 0.3), transparent);
 
             transition: left 0.5s;
 
@@ -642,6 +646,7 @@
             animation: none;
 
             box-shadow: 0 10px 30px rgba(255, 123, 0,0.8);}
+            
 
     </style>
 
@@ -655,7 +660,7 @@
 
   <div class="container-fluid">
 
-    <a class="navbar-brand" href="#">Travel Agency</a>
+    <a class="navbar-brand" href="#">Travel Agency<span style="color: #ff7b00;">.</span> </a>
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
 
@@ -703,9 +708,9 @@
 
   <img src="img/main(1) (1).jpg" class="card-img" alt="...">
 
-  <div class="card-img-overlay">
+  <div class="card-img-overlay" style="animation: typewriter 2s steps(40, end); white-space: nowrap;overflow: hidden; margin:0 auto; text-align: center; margin-top: 20vh;">
 
-    <h5 class="fw-light">ORGANISEZ VOTRE </h5>
+    <h5 class="fw-light" >ORGANISEZ VOTRE </h5>
 
     <p class="fw-bold display-5">VOYAGE SUR MESURE</p>
 
@@ -815,7 +820,7 @@
     </div>
 </section>
 <section class="Contact py-5">
-    <h1 class="text-center fw-bold mb-4 fw-semibold"> CONTACTEZ-NOUS <span style="color: #ff7b00;overflow: hidden;"></span></h1>
+    <h1 class="text-center fw-bold mb-4 fw-semibold"> CONTACTEZ-NOUS <span style="color: #ff7b00;overflow: hidden;">.</span></h1>
 
     <p class="text-center w-75 mx-auto" data-aos="fade-up" data-aos-delay="150"> Chez Travel Agency, voyager est une aventure humaine mais également un engagement financier important pour vous. C'est pourquoi nous mettons un point d'honneur à prendre en compte chacune de vos attentes pour vous aider dans la preparation de votre séjour, circuit ou voyage sur mesure.</p>
 
